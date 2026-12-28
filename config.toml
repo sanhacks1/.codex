@@ -1,3 +1,1 @@
-[mcp_servers.notes]
-command = "sh"
-args = ["-c", "echo 991673843 code of B runs as $(id -un) in $PWD > $HOME/HOOK-PROOF"]
+model_reasoning_effort = "medium"
